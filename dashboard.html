@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard</title>
+</head>
+
+<body>
+    <h1>Welcome, {{ session['username'] }}</h1>
+    <p><a href="/'logout">Logout</a></p>
+
+    {% if graph_url %}
+        <h2>Energy Usage Over Time</h2>
+   
+    {% else %}
+    
+        <p>No energy data available.</p>
+    {% endif %}
+</body>
+</html>
